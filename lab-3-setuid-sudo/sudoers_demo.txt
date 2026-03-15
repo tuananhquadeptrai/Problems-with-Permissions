@@ -1,0 +1,13 @@
+# Mau sudoers cho lab. Khong copy nguyen van vao he thong that.
+
+# Ban qua rong, khong nen dung:
+# bob ALL=(root) NOPASSWD: /usr/bin/tee, /bin/bash
+
+# Ban hep hon de demo:
+# bob ALL=(root) NOPASSWD: /opt/os-permissions-lab/bin/safer_helper /tmp/os-permissions-lab/safe-output/report.txt
+
+# Giai thich:
+# - Khong cho phep shell tong quat
+# - Rang buoc binary cu the
+# - Rang buoc file dich cu the neu can
+# - Chi dung trong VM lab
